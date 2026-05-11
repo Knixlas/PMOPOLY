@@ -157,7 +157,7 @@ Fixat i `backend/companion.py::_calc_tb` + alla `projectedScore`-faser + dashboa
 - Alternativt: regelboken uppdateras till nuvarande 8/20/26-skala om det är medvetet (men 26 är obegripligt på ett D20 + max 12 erfarenhet = max 32, det betyder att "utmärkt utfall" bara nås med ≥14 erfarenhet — det matchar inte regelbokens "endast nåbart med hög erfarenhet").
 **Status:** Omfattande — påverkar alla händelse- och kulturkort. Bekräftelse-beslut behövs först.
 
-### B12. ⬜ Slutpoängens BTA-divisor inkluderar inte sålda BRF i `_gf_finish`
+### B12. ✅ Slutpoängens BTA-divisor inkluderar inte sålda BRF i `_gf_finish`
 **Regelboken (§9.3):** "Vid slutvärderingen räknas total BTA som summan av alla projekt kvarteret PLACERAT på marken (inklusive expansioner), plus BRF som sålts efter Skede 2, plus eventuella fastigheter som köpts på sekundärmarknaden."
 **Koden (`backend/engine.py:3587`):** `total_bta = sum(p.bta for p in player.fastigheter)` — BRF är borttagna från `fastigheter` vid Skede 3-setup (`engine.py:2943-2944`), så de räknas inte med. Köpta fastigheter på sekundärmarknaden läggs däremot till `fastigheter`.
 **Avvikelse:** Sålda BRF saknas i BTA-divisorn, vilket ger orättvist högt jämförelsetal för kvarter som sålt mycket BRF. Detta är exakt det regelboken §9.3 vill förhindra.
@@ -366,3 +366,4 @@ Finns i `companion.html` profit_score. Inte i regelboken. **Är detta avsiktligt
 | 2026-05-01 | B3 | ✅ | f(n) implementerat i `backend/economics.py` (`deviation_factor`, `calc_deviation_n`) + applicerat på slutpoäng + display i companion. Commit `fba6b74` på `slutformel-fix`. |
 | 2026-05-01 | B2 | ✅ | Grundformel `+ TG` → `+ TB` (Mkr) per §9.1. TB=0 om ABT-budget ≤ 0. Commit `fba6b74` på `slutformel-fix`. |
 | 2026-05-11 | A5, B10–B14, C13–C15, D4, E4–E6 | sveps-upptäckt | Regelvakts heltäckande svep av aktuell `ÅKEPOL_Regelbok.docx` (2026-05-03) mot kod + data identifierade 13 nya punkter. Mest kritiskt: B11 (D20-skala fel), B12 (BTA utelämnar sålda BRF), A5 (två slutformler), B10 (AC-val BTA vs ABT). |
+| 2026-05-11 | B12 | ✅ | BTA-divisor i `_f4_final_valuation` (engine.py:3586-3590) räknar nu placerade projekt (inkl. sålda BRF via `player.total_bta`) + köpta sekundärmarknadsfastigheter. Matchar `economics.calc_final_score`. Commit-hash: uncommittad. |

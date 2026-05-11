@@ -3583,8 +3583,10 @@ def _f4_final_valuation(room, events):
         player.f4_tb = tb
         player.f4_score = score
 
-        # BTA-normalized score
-        total_bta = sum(p.bta for p in player.fastigheter)
+        # BTA-normalized score per §9.1: placerade projekt (inkl. sålda BRF) + köpta fastigheter
+        project_ids = {p.id for p in player.projects}
+        bought_bta = sum(p.bta for p in player.fastigheter if p.id not in project_ids)
+        total_bta = player.total_bta + bought_bta
         score_per_bta = (score / (total_bta / 1000)) if total_bta > 0 else 0
         player.f4_score_per_bta = score_per_bta
 
