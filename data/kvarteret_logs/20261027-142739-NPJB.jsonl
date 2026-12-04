@@ -1,0 +1,6 @@
+{"ts": "2026-10-27T14:27:47", "rum": "NPJB", "steg": "lobby", "runda": 0, "spelare": null, "vad": "start", "data": {"spelare": ["Team Norr", "Datorbolag 1", "Team Syd"]}}
+{"ts": "2026-10-27T14:27:54", "rum": "NPJB", "steg": "pc", "runda": 0, "spelare": "22ouffd8", "vad": "beslut", "data": {"id": "PC-8"}}
+{"ts": "2026-10-27T14:27:54", "rum": "NPJB", "steg": "pc", "runda": 0, "spelare": "spy9gxe4", "vad": "beslut", "data": {"id": "PC-3"}}
+{"ts": "2026-10-27T14:28:01", "rum": "NPJB", "steg": "p1", "runda": 1, "spelare": "22ouffd8", "vad": "beslut", "data": {"val": "projekt", "typ": "KONTOR"}}
+{"ts": "2026-10-27T14:28:01", "rum": "NPJB", "steg": "p1", "runda": 1, "spelare": "spy9gxe4", "vad": "beslut", "data": {"val": "projekt", "typ": "KONTOR"}}
+{"ts": "2026-10-27T14:28:01", "rum": "NPJB", "steg": "p1", "runda": 1, "spelare": null, "vad": "runda_p1", "data": {"22ouffd8": ["Krock om kontor! Du slog D6 = 6.", "Du tog Kontoret Bastionen (2000 kvm BTA). Kvalitetskrav +1, hållbarhetskrav +1.", "Politikkort: Överklagad detaljplan → Förlora 2 riskbuffertar."], "43xb1d1l": ["Krock om kontor! Du slog D6 = 6.", "Du tog Kontoret Kometbanan (1750 kvm BTA). Kvalitetskrav +2, hållbarhetskrav +2."], "spy9gxe4": ["Krock om kontor! Du slog D6 = 5.", "Du tog Kontoret Stjärnhamnen (2000 kvm BTA). Kvalitetskrav +2, hållbarhetskrav +3."]}}

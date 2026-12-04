@@ -6,6 +6,18 @@
       "runtimeExecutable": "python",
       "runtimeArgs": ["-m", "uvicorn", "backend.main:app", "--host", "0.0.0.0", "--port", "8000", "--reload"],
       "port": 8000
+    },
+    {
+      "name": "kvarteret-worktree",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "uvicorn", "main:app", "--app-dir", "C:\\PMOPOLY\\.claude\\worktrees\\kvarteret-deploy\\backend", "--host", "127.0.0.1", "--port", "8010"],
+      "port": 8010
+    },
+    {
+      "name": "akepol-spel-kortlage",
+      "runtimeExecutable": "python",
+      "runtimeArgs": ["-m", "uvicorn", "spel.server.app:app", "--app-dir", "C:\\PMOPOLY\\.claude\\worktrees\\kvarteret-deploy", "--host", "127.0.0.1", "--port", "8020"],
+      "port": 8020
     }
   ]
 }
